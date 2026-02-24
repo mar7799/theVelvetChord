@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The Velvet Cord - Exclusive live events in Dallas. Family celebrations, concerts & special moments.">
+    <meta name="keywords" content="event management, Dallas events, family events, concerts, The Velvet Cord">
+    <title>The Velvet Cord | Exclusive Live Events | Dallas</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="nav" id="nav">
+        <div class="nav-container">
+            <a href="#hero" class="logo">
+                <img src="assets/logo.png" alt="The Velvet Cord" class="logo-img">
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero" id="hero">
+        <div class="hero-content">
+            <img src="assets/logo.png" alt="The Velvet Cord - Exclusive Live Events" class="hero-logo">
+            <p class="hero-tagline">Dallas, Texas</p>
+            <a href="#contact" class="btn btn-primary">Get in Touch</a>
+        </div>
+    </header>
+
+    <section class="about" id="about">
+        <div class="container">
+            <span class="section-label">About</span>
+            <h2 class="section-title">Simple. Personal. Memorable.</h2>
+            <p class="about-text">
+                <strong>The Velvet Cord</strong> is a Dallas-based event company. We focus on family events—birthdays, reunions, anniversaries—and concerts and live events.
+            </p>
+            <p class="about-text">
+                We keep it simple. No over-the-top production—just thoughtful planning and attention to detail so you can enjoy the moment.
+            </p>
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <div class="container">
+            <span class="section-label">What We Do</span>
+            <h2 class="section-title section-title-center">Family Events & Concerts</h2>
+            <div class="services-grid">
+                <article class="service-card">
+                    <h3>Birthdays</h3>
+                    <p>Milestone birthdays and family celebrations.</p>
+                </article>
+                <article class="service-card">
+                    <h3>Reunions</h3>
+                    <p>Family reunions and get-togethers.</p>
+                </article>
+                <article class="service-card">
+                    <h3>Anniversaries</h3>
+                    <p>Celebrating your special years together.</p>
+                </article>
+                <article class="service-card">
+                    <h3>Concerts</h3>
+                    <p>Live music and concert events.</p>
+                </article>
+                <article class="service-card">
+                    <h3>Special Occasions</h3>
+                    <p>Baby showers, graduations, and more.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="events" id="events">
+        <div class="container">
+            <span class="section-label">Upcoming</span>
+            <h2 class="section-title section-title-center">Events</h2>
+            <div class="events-list">
+                <article class="event-card">
+                    <div class="event-badge">Concert</div>
+                    <h3>Concert Launch</h3>
+                    <p class="event-date">Early July</p>
+                    <p class="event-desc">Details coming soon.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <span class="section-label">Contact</span>
+                    <h2 class="section-title">Let's Talk</h2>
+                    <p>Planning a family event? Reach out—we'd love to help.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <strong>Email</strong>
+                            <a href="mailto:thevelvetcord@gmail.com">thevelvetcord@gmail.com</a>
+                        </div>
+                        <div class="contact-item">
+                            <strong>Phone</strong>
+                            <a href="tel:+17275109793">(727) 510-9793</a>
+                        </div>
+                        <div class="contact-item">
+                            <strong>Location</strong>
+                            <address>Dallas, Texas</address>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" action="https://formsubmit.co/thevelvetcord@gmail.com" method="POST">
+                    <input type="hidden" name="_replyto">
+                    <input type="hidden" name="_subject" value="The Velvet Cord - New Inquiry">
+                    <input type="hidden" name="_next">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required placeholder="Your name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required placeholder="your@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="event">Event Type</label>
+                        <select id="event" name="event">
+                            <option value="">What kind of event?</option>
+                            <option value="birthday">Birthday</option>
+                            <option value="reunion">Family Reunion</option>
+                            <option value="anniversary">Anniversary</option>
+                            <option value="concert">Concert</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="4" required placeholder="Tell us about your event..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Send</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <img src="assets/logo.png" alt="The Velvet Cord" class="footer-logo-img">
+                <p class="footer-tagline">Exclusive Live Events • Dallas, Texas</p>
+                <p class="footer-copy">&copy; <span id="year"></span> The Velvet Cord</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
